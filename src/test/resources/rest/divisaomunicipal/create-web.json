@@ -1,0 +1,11 @@
+{
+    "tipo": "LOCALIDADE",
+    "divisaoMunicipal": "Grande BH",
+    "municipio": "Belo Horizonte",
+    "estado": "MG",
+    "localizacao": {
+        "latitude": "-19.919",
+        "longitude": "-43.938"
+    },
+    "status": "ATIVO"
+}

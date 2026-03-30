@@ -1,0 +1,18 @@
+{
+    "nomeServico": "EmissaoCertidao",
+    "geraCertificado": true,
+    "aplicaAprovacaoTacita": false,
+    "documentoList": [
+        {
+            "nomeDocumento": "RG ou CNH",
+            "obrigatorio": true,
+            "descricaoDocumento": "Cópia digitalizada do documento de identificação com foto."
+        },
+        {
+            "nomeDocumento": "Comprovante de Residência",
+            "obrigatorio": true,
+            "descricaoDocumento": "Conta de água, luz ou telefone."
+        }
+    ],
+    "status": "ATIVO"
+}

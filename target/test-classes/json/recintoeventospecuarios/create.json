@@ -1,0 +1,38 @@
+{
+    "informacoesBasicasForm": {
+        "nomeRecinto": "Recinto de Eventos Agropecuários Central",
+        "tipoRecinto": "Parque de Exposição",
+        "unidadeMedidaAreas": "Hectares",
+        "areaAlojamentoAnimais": 1222.55,
+        "capacidadeLotacaoBovinos": 33,
+        "aptoDescansoAnimal": true
+    },
+    "proprietarioFormList": [
+        {
+            "tipoProprietario": "Física",
+            "nomeProprietario": "Lucas Lopes",
+            "documentoProprietario": "09668406079"
+        }
+    ],
+    "informacoesEnderecoForm": {
+        "zona": "Urbana",
+        "cep": "37200001",
+        "numero": "15",
+        "complemento": "Área destinada a eventos"
+    },
+    "informacoesContatoFormList": [
+        {
+            "contato": "testes@email.com"
+        },
+        {
+            "contato": "(89) 03246-7912"
+        }
+    ],
+    "codigoIBGE": "3138203",
+    "anexoFormList": [
+        {
+            "nomeAnexo": "teste-minio.png"
+        }
+    ],
+    "status": "Ativo"
+}

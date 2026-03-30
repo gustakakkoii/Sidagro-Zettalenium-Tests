@@ -1,0 +1,16 @@
+{
+    "version": 0,
+    "nome": "Testes",
+    "tipoCultura": "ANUAL",
+    "variedadeList": [
+        {
+            "nomeVariedade": "Backend",
+            "status": "ATIVO"
+        },
+        {
+            "nomeVariedade": "Frontend",
+            "status": "ATIVO"
+        }
+    ],
+    "status": "ATIVO"
+}

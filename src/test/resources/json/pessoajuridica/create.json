@@ -1,0 +1,39 @@
+{
+    "informacoesBasicasForm": {
+        "cnpj": "35121979000130",
+        "razaoSocialEsperado": "J OLIVEIRA AQUINO",
+        "nomeFantasia": "VerdeCampo"
+    },
+    "enderecoPostalForm": {
+        "cep": "30140071",
+        "estado": "Minas Gerais",
+        "municipio": "Belo Horizonte",
+        "endereco": "Rua da Bahia",
+        "numero": "1200",
+        "bairro": "Lourdes",
+        "complemento": "Ed. Empresarial Centro"
+    },
+    "enderecoResidencialForm": {
+        "zona": "Rural",
+        "estado": "Minas Gerais",
+        "municipio": "Belo Horizonte",
+        "endereco": "Afonso Pena",
+        "bairro": "Centro"
+    },
+    "representantesLegaisFormList": [
+        {
+            "representanteLegal": "Lucas Lopes",
+            "anexo": "teste-minio.png"
+        }
+    ],
+    "informacoesContatoForm": {
+        "email": "contato@verdecampo.com.br",
+        "telefone": "31998451122",
+        "obeservacaoTelefone": "Telefone principal da sede"
+    },
+    "anexoFormList": [
+        {
+            "nomeAnexo": "teste-minio.png"
+        }
+    ]
+}

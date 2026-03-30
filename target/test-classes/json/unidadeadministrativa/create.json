@@ -1,0 +1,22 @@
+{
+    "informacoesBasicasForm": {
+        "tipo": "Coordenadoria Regional",
+        "nome": "Coordenadoria Regional dos Testes Automatizados",
+        "sigla": "CRTA",
+        "unidadePai": "Escritório Central do IMA"
+    },
+    "informacoesEnderecoForm": {
+        "zona": "Urbana",
+        "cep": "69900-970",
+        "numero": "1200",
+        "complemento": "Prédio Administrativo"
+    },
+    "informacoesContatoFormList": [
+        {
+            "tipoContato": "E-mail",
+            "contato": "contato@sma.aurora.gov.br",
+            "observacoes": "Canal oficial de comunicação"
+        }
+    ],
+    "status": "Ativo"
+}

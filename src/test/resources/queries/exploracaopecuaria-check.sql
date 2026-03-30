@@ -1,0 +1,10 @@
+select ep.CODIGO_IMA,
+       ep.STATUS,
+       ep.UNIDADE_MEDIDA_AREA,
+       e.NOME_ESPECIE,
+       e.GRUPO_ESPECIE,
+       ea.NOME_ESTABELECIMENTO
+from EXPLORACAO_PECUARIA ep
+     join ESPECIE e on e.ID = ep.ESPECIE_ID
+     join ESTABELECIMENTO_AGROPECUARIO ea on ea.ID = ep.ESTABELECIMENTO_AGROPECUARIO_ID
+where e.CODIGOMAPA = ':codigoMapa';

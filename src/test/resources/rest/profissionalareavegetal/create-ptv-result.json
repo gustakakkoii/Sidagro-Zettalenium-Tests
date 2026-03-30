@@ -1,0 +1,231 @@
+{
+    "pessoaFisica": {
+        "tipoPessoa": "PESSOA_FISICA",
+        "apelido": "string",
+        "meioContatoList": [
+            {
+                "observacao": "string",
+                "obrigatorio": true,
+                "tipoContato": "EMAIL",
+                "version": 0,
+                "contato": "emailteste@email.com"
+            }
+        ],
+        "enderecoPostal": {
+            "estado": "MG",
+            "localizacao": {
+                "latitude": -21.253652,
+                "longitude": -45.006299
+            },
+            "endereco": "Rua Mamante Vitorino",
+            "numero": "123",
+            "municipio": "Lavras",
+            "bairro": "Aquenta Sol",
+            "version": 0,
+            "cep": "37202876",
+            "zona": "URBANA",
+            "complemento": "Apartamento 101",
+            "divisaoMunicipalList": [
+            ]
+        },
+        "estadoCivil": "SOLTEIRO",
+        "version": 0,
+        "representanteLegalList": [
+        ],
+        "situacaoIndividuo": "FALECIDO",
+        "mesmoEndereco": true,
+        "usuario": {
+            "cpf": "85215246840",
+            "nome": "Otávio Benício Teixeira",
+            "version": 0,
+            "email": "otavio.benicio.teixeira@agencia10clic.com.br",
+            "emailVerificado": false,
+            "status": "ATIVO"
+        },
+        "enderecoResidencial": {
+            "estado": "MG",
+            "localizacao": {
+                "latitude": -21.253652,
+                "longitude": -45.006299
+            },
+            "endereco": "Estrada da Fazenda Vale Verde",
+            "municipio": "Lavras",
+            "version": 0,
+            "zona": "RURAL",
+            "divisaoMunicipalList": []
+        },
+        "dataNascimento": "2005-10-16",
+        "sexo": "NAO_INFORMADO",
+        "status": "ATIVO"
+    },
+    "formacaoProfissional": {
+        "label": "Engenheiro Florestal",
+        "value": "ENGENHEIRO_FLORESTAL"
+    },
+    "observacao": "Habilitado para emissão de CFO/CFOC (não é serviço oficial).",
+    "estabelecimentoAgropecuarioList": [
+        {
+            "endereco": {
+                "estado": "MG",
+                "localizacao": {
+                    "latitude": -20.39,
+                    "longitude": -44.49
+                },
+                "endereco": "Estrada da Fazenda Vale Verde",
+                "municipio": "Itaguara",
+                "version": 0,
+                "descricao": null,
+                "zona": "RURAL"
+            },
+            "areaProdutiva": 2000000,
+            "anexoList": [
+            ],
+            "viasAcesso": "Estrada da Boa Esperança, acesso pela BR-265, km 103, sentido Lavras-Itumirim.",
+            "version": 0,
+            "confrontantes": "José Almeida, proprietário do Sítio Boa Vista, confrontando com as Fazendas São Bento e Santa Clara.",
+            "tipoEstabelecimento": "FAZENDA",
+            "codigoIma": "31322060014",
+            "nomeEstabelecimento": "Fazenda Campo Belo",
+            "observacoes": "A Fazenda Boa Esperança possui acesso principal pela BR-265 e conta com sistema de irrigação automatizado. O CEP 37205-000 corresponde à região rural de Lavras.",
+            "areaTotal": 10000000,
+            "numCAR": "MG123897120389",
+            "cadastroProvisorio": false,
+            "unidadeMedidaArea": "METROS_QUADRADOS",
+            "status": "ATIVO",
+            "pessoaList": [
+                {
+                    "tipoPessoa": "PESSOA_FISICA",
+                    "nome": "Otávio Benício Teixeira",
+                    "cpfCnpj": "85215246840",
+                    "version": 0
+                }
+            ]
+        }
+    ],
+    "crea": "506779200",
+    "servicoOficial": true,
+    "lastModifiedBy": 1,
+    "anexoList": [
+        {
+            "minioId": "a8124512-f111-122a-a6bf-fa9aaaa",
+            "nomeOriginalAnexo": "foto.jpg",
+            "version": 0,
+            "descricao": "Foto do profissional"
+        }
+    ],
+    "extensaoHabilitacaoPTV": null,
+    "numeroHabilitacaoCFOeCFOC": null,
+    "version": 0,
+    "profissionalServicoOficial": {
+        "pessoaFisica": {
+            "tipoPessoa": "PESSOA_FISICA",
+            "apelido": "string",
+            "meioContatoList": [
+                {
+                    "observacao": "string",
+                    "obrigatorio": true,
+                    "tipoContato": "EMAIL",
+                    "version": 0,
+                    "contato": "emailteste@email.com"
+                }
+            ],
+            "enderecoPostal": {
+                "estado": "MG",
+                "localizacao": {
+                    "latitude": -21.253652,
+                    "longitude": -45.006299
+                },
+                "endereco": "Rua Mamante Vitorino",
+                "numero": "123",
+                "municipio": "Lavras",
+                "bairro": "Aquenta Sol",
+                "version": 0,
+                "cep": "37202876",
+                "zona": "URBANA",
+                "complemento": "Apartamento 101"
+            },
+            "estadoCivil": "SOLTEIRO",
+            "version": 0,
+            "representanteLegalList": [
+            ],
+            "situacaoIndividuo": "FALECIDO",
+            "mesmoEndereco": true,
+            "usuario": {
+                "cpf": "85215246840",
+                "nome": "Otávio Benício Teixeira",
+                "version": 0,
+                "email": "otavio.benicio.teixeira@agencia10clic.com.br",
+                "emailVerificado": false,
+                "status": "ATIVO"
+            },
+            "enderecoResidencial": {
+                "estado": "MG",
+                "localizacao": {
+                    "latitude": -21.253652,
+                    "longitude": -45.006299
+                },
+                "endereco": "Estrada da Fazenda Vale Verde",
+                "municipio": "Lavras",
+                "version": 0,
+                "descricao": null,
+                "zona": "RURAL",
+                "divisaoMunicipalList": []
+            },
+            "dataNascimento": "2005-10-16",
+            "sexo": "NAO_INFORMADO",
+            "status": "ATIVO"
+        },
+        "unidadeAdministrativa": {
+            "sigla": "CRITG01",
+            "endereco": {
+                "estado": "MG",
+                "localizacao": {
+                    "latitude": -20.39,
+                    "longitude": -44.49
+                },
+                "endereco": "Estrada da Fazenda Vale Verde",
+                "municipio": "Itaguara",
+                "descricao": null,
+                "zona": "RURAL"
+            },
+            "meioContatoList": [
+                {
+                    "observacao": "Testes API",
+                    "obrigatorio": false,
+                    "tipoContato": "TELEFONE_MOVEL",
+                    "version": 0,
+                    "contato": "995986772"
+                }
+            ],
+            "nome": "Coordenadoria Regional Itaguara",
+            "tipoUnidadeAdministrativa": {
+                "label": "Coordenadoria Regional"
+            },
+            "version": 0,
+            "unidadePai": {
+                "nome": "Escritório Central do IMA",
+                "version": 0
+            },
+            "status": "ATIVO"
+        },
+        "masp": "1017185-8",
+        "observacao": "Profissional recém-cadastrado.",
+        "servicoOficial": "ESTADUAL",
+        "anexoList": [
+            {
+                "minioId": "a8124512-g111-122axxxx-a6bf-fa9aaa5",
+                "nomeOriginalAnexo": "fotos.jpg",
+                "id": 2,
+                "version": 0,
+                "descricao": "Foto do dono da fazenda"
+            }
+        ],
+        "version": 0,
+        "status": "ATIVO"
+    },
+    "habilitadoEmissaoCFOeCFOC": false,
+    "tipoProfissional": "VEGETAL",
+    "habilitadoEmissaoPTV": true,
+    "extensaoHabilitacaoCFOeCFOC": null,
+    "status": "ATIVO"
+}

@@ -1,0 +1,28 @@
+{
+    "cnpj": "56516684000133",
+    "razaoSocial": "Integradora Agrícola do Cerrado Ltda.",
+    "nomeFantasia": "AgroCerrado",
+    "tipoIntegradoraCooperativa": "INTEGRADORA",
+    "status": "ATIVO",
+    "meioContatoList": [
+        {
+            "tipoContato": "EMAIL",
+            "contato": "contato@agrocerrado.com.br",
+            "observacao": "Contato institucional"
+        }
+    ],
+    "endereco": {
+        "zona": "URBANA",
+        "municipio": "Itaguara",
+        "estado": "MG",
+        "bairro": "Bairro Teste",
+        "cep": 35488000,
+        "endereco": "Teste endereço",
+        "numero": "10",
+        "divisaoMunicipalList": [],
+        "localizacao": {
+            "latitude": -20.39560,
+            "longitude": -44.48969
+        }
+    }
+}

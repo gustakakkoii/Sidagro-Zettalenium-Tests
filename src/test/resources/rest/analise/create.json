@@ -1,0 +1,58 @@
+{
+    "entityId": null,
+    "dto": {
+        "estabelecimentoAgropecuario": {
+            "id": 1,
+            "version": 0
+        },
+        "pessoaExploracaoPecuariaList": [
+            {
+                "pessoa": {
+                    "id": 1,
+                    "version": 0
+                },
+                "titular": true,
+                "tipoProdutor": "INQUILINO"
+            }
+        ],
+        "inscricaoEstadual": "1234567890123",
+        "grupoEspecie": "ANFIBIOS",
+        "especie": {
+            "id": 1,
+            "version": 0
+        },
+        "areaTotal": 10.0,
+        "observacao": "Exploração de aves para produção de carne",
+        "possuiEstacaoMonta": true,
+        "tipoEstabelecimentoCriacao": "PECUARIA_CORTE",
+        "animaisImportados": false,
+        "vendaReprodutores": true,
+        "origemAnimaisReposicao": "ESTADUAL",
+        "origemAnimaisReproducao": "ESTADUAL",
+        "tipoProducaoTecnica": "TECNIFICADA",
+        "anexoList": [],
+        "campoComplementarList": [
+            {
+                "campoComplementar": {
+                    "id": 1,
+                    "version": 0
+                },
+                "valorCampoComplementar": "Extensivo"
+            }
+        ],
+        "status": "ATIVO",
+        "codigoIma": "10002",
+        "vinculoExploracaoPecuaria": {
+            "anexoVinculoExploracaoPecuaria": {
+                "nomeOriginalAnexo": "contrato_arrendamento.pdf",
+                "descricao": "Contrato de arrendamento",
+                "minioId": "a8144512-fe11-4322a-a6bf-fa911d0361ae"
+            },
+            "dataVencimento": "2029-12-31"
+        }
+    },
+    "statusAprovacao": "PENDENTE",
+    "tipoSolicitacao": "CADASTRO",
+    "tipoAnalise": "EXPLORACAO_PECUARIA",
+    "parecer": "TestesFuncionais"
+}

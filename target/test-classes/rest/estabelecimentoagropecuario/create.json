@@ -1,0 +1,24 @@
+{
+    "status": "ATIVO",
+    "tipoEstabelecimento": "CASA",
+    "nomeEstabelecimento": "Boa Esperança",
+    "cadastroProvisorio": false,
+    "pessoaList": [ ],
+    "endereco": {
+        "zona": "RURAL",
+        "municipio": "Itaguara",
+        "estado": "MG",
+        "endereco": "Estrada da Fazenda Vale Verde",
+        "localizacao": {
+            "latitude": -20.39,
+            "longitude": -44.49
+        }
+    },
+    "unidadeMedidaArea": "METROS_QUADRADOS",
+    "areaTotal": 10000000,
+    "areaProdutiva": 2000000,
+    "numCAR": "MG3158805770CA070F3E375671",
+    "confrontantes": "José Almeida, proprietário do Sítio Boa Vista, confrontando com as Fazendas São Bento e Santa Clara.",
+    "viasAcesso": "Estrada da Boa Esperança, acesso pela BR-265, km 103, sentido Lavras-Itumirim.",
+    "observacoes": "A Fazenda Boa Esperança possui acesso principal pela BR-265 e conta com sistema de irrigação automatizado. O CEP 37205-000 corresponde à região rural de Lavras."
+}

@@ -1,0 +1,8 @@
+{
+    "titulo": "NovaNotificacao",
+    "assunto": "Foi implantada uma nova versão com melhorias no controle de GTAs.",
+    "usuario": {
+        "id": 1,
+        "version": 0
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "tipoPapel": "COMPLEMENTAR",
+    "permissaoList": [
+        {
+            "entidade": "PESSOA_FISICA",
+            "entidadeLabel": "Pessoa Física",
+            "interno_sistema": false,
+            "id": 1,
+            "subModulo": null,
+            "acao": "LISTAR",
+            "modulo": "Geral"
+        },
+        {
+            "entidade": "PESSOA_FISICA",
+            "entidadeLabel": "Pessoa Física",
+            "interno_sistema": false,
+            "id": 2,
+            "subModulo": null,
+            "acao": "CRIAR",
+            "modulo": "Geral"
+        }
+    ],
+    "nome": "Funcionário IMA - Veterinário",
+    "version": 0,
+    "status": "INATIVO"
+}

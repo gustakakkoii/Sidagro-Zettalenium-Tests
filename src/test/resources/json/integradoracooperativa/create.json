@@ -1,0 +1,19 @@
+{
+    "informacoesBasicas": {
+        "cnpj": "63.008.475/0001-44",
+        "razaoSocial": "Cooperativa Agrícola do Vale",
+        "nomeFantasia": "CoopVale",
+        "integradoraOuCooperativa": "Cooperativa"
+    },
+    "informacoesEndereco": {
+        "zona": "Urbana",
+        "cep": "38406-151",
+        "numero": "100",
+        "complemento": "Sala 201"
+    },
+    "informacoesContato": {
+        "tipoContato": "E-mail",
+        "email": "contato@coopvale.com.br",
+        "observacoes": "Atendimento das 8h às 17h, exceto feriados."
+    }
+}

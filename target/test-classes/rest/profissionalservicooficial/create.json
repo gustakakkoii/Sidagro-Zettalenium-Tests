@@ -1,0 +1,21 @@
+{
+    "pessoaFisica" : {
+        "id": 0,
+        "version": 0
+    },
+    "servicoOficial" : "ESTADUAL",
+    "masp" : "1017185-8",
+    "unidadeAdministrativa" : {
+        "id": 0,
+        "version": 0
+    },
+    "anexoList": [
+        {
+            "nomeOriginalAnexo": "fotos.jpg",
+            "descricao": "Foto do dono da fazenda",
+            "minioId": "a8124512-g111-122axxxx-a6bf-fa9aaa5"
+        }
+    ],
+    "observacao": "Profissional recém-cadastrado.",
+    "status": "ATIVO"
+}

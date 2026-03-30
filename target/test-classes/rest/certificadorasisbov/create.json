@@ -1,0 +1,16 @@
+{
+    "version": 0,
+    "nome": "Certificadora AgroTech Brasil",
+    "credenciamento": "CRE-2025-4587",
+    "statusCertificadoraSisbov": "REGULAR",
+    "possuiCertificadoraEscritorio": false,
+    "pessoaJuridica": {
+        "version": 0
+    },
+    "profissionalAreaAnimal": {
+        "version": 0,
+        "id": 1
+    },
+    "observacao": "Certificadora especializada em rastreabilidade de bovinos.",
+    "status": "ATIVO"
+}

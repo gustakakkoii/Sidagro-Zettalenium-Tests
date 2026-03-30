@@ -1,0 +1,33 @@
+{
+    "tipoUnidadeAdministrativa": {
+        "value": "ESCRITORIO_SECCIONAL",
+        "labael": "Escritório Seccional"
+    },
+    "nome": "Escritorio Seccional Itaguara",
+    "unidadePai": {
+        "id": 2,
+        "version": 0
+    },
+    "sigla": "ESITG01",
+    "endereco": {
+        "zona": "URBANA",
+        "municipio": "Itaguara",
+        "estado": "MG",
+        "cep": 35488000,
+        "endereco": "Rua Claudio",
+        "bairro": "Centro",
+        "numero": 296,
+        "localizacao": {
+            "latitude": -20.39560,
+            "longitude": -44.48969
+        }
+    },
+    "meioContatoList": [
+        {
+            "tipoContato": "EMAIL",
+            "contato": "escritorio@email.com",
+            "observacao": "Testes API"
+        }
+    ],
+    "status": "ATIVO"
+}

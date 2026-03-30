@@ -1,0 +1,98 @@
+{
+    "pessoaFisica":{
+        "tipoPessoa":"PESSOA_FISICA",
+        "apelido":"string",
+        "anexoList":[
+
+        ],
+        "meioContatoList":[
+            {
+                "observacao":"string",
+                "obrigatorio":true,
+                "tipoContato":"EMAIL",
+                "contato":"emailteste@email.com"
+            }
+        ],
+        "enderecoPostal":{
+            "estado":"MG",
+            "localizacao":{
+                "latitude":-21.253652,
+                "longitude":-45.006299
+            },
+            "endereco":"Rua Mamante Vitorino",
+            "numero":"123",
+            "municipio":"Lavras",
+            "bairro":"Aquenta Sol",
+
+            "descricao":null,
+            "cep":"37202876",
+            "zona":"URBANA",
+            "complemento":"Apartamento 101"
+        },
+        "estadoCivil":"SOLTEIRO",
+        "situacaoIndividuo":"FALECIDO",
+        "mesmoEndereco":true,
+        "usuario":{
+            "cpf":"85215246840",
+            "nome":"Otávio Benício Teixeira",
+            "email":"otavio.benicio.teixeira@agencia10clic.com.br",
+            "emailVerificado":false,
+            "status":"ATIVO"
+        },
+        "enderecoResidencial":{
+            "estado":"MG",
+            "localizacao":{
+                "latitude":-21.253652,
+                "longitude":-45.006299
+            },
+            "endereco":"Estrada da Fazenda Vale Verde",
+            "municipio":"Lavras",
+            "descricao":null,
+            "zona":"RURAL"
+        },
+        "dataNascimento":"2005-10-16",
+        "sexo":"NAO_INFORMADO",
+        "status":"ATIVO"
+    },
+    "formacaoProfissional":{
+        "label":"Engenheiro Florestal",
+        "value":"ENGENHEIRO_FLORESTAL"
+    },
+    "observacao":"Habilitado para emissão de CFO/CFOC (não é serviço oficial).",
+    "numeroHabilitacaoPTV":null,
+    "estabelecimentoAgropecuarioList":[
+
+    ],
+    "crea":"506779200",
+    "servicoOficial":false,
+    "anexoList":[
+        {
+            "minioId":"a8124512-f111-122a-a6bf-fa9aaaa",
+            "nomeOriginalAnexo":"foto.jpg",
+            "descricao":"Foto do profissional"
+        }
+    ],
+    "extensaoHabilitacaoPTV":null,
+    "version":0,
+    "profissionalServicoOficial":null,
+    "habilitadoEmissaoCFOeCFOC":true,
+    "tipoProfissional":"VEGETAL",
+    "profissionalAreaVegetalPragaList":[
+        {
+            "observacao":"Curso realizado pelo IMA com certificação válida",
+            "dataVencimentoHabilitacao":"2029-03-15",
+            "createdBy":1,
+            "praga":{
+                "nomePopular":"Praga Exemplar",
+                "nomeCientifico":"ExemplariusPragus",
+                "status":"ATIVO"
+            },
+            "vencida":false,
+            "version":0,
+            "dataCursoHabilitacao":"2024-03-15"
+        }
+    ],
+    "habilitadoEmissaoPTV":false,
+    "extensaoHabilitacaoCFOeCFOC":null,
+    "status":"ATIVO"
+}

@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="ima">
+  <test name="AllTests">
+    <packages>
+      <package name="br.ima.test.api.cases"/>
+      <package name="br.ima.test.web.cases"/>
+    </packages>
+  </test>
+</suite>

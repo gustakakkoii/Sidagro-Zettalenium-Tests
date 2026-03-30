@@ -1,0 +1,17 @@
+{
+    "informacoesBasicasForm": {
+        "proprietarioForm": {
+            "nomeProprietario": "Lucas Lopes",
+            "documentoProprietario": "09668406079"
+        },
+        "esferaServicoOficial": "Estadual",
+        "masp": "A1B9C788XYZ"
+    },
+    "anexoFormList": [
+        {
+            "nomeAnexo": "teste-minio.png"
+        }
+    ],
+    "unidadeAdministrativa": "Coordenadoria Regional Itaguara",
+    "status": "Ativo"
+}

@@ -1,0 +1,26 @@
+{
+    "informacoesBasicas": {
+        "nomePromotora": "Promotora AgroEventos LTDA"
+    },
+    "opcaoRecolhimento": {
+        "recolhimento": false
+    },
+    "proprietarioForm": {
+        "nomeProprietario": "TestesAutomatizadosLTDA",
+        "documentoProprietario": "27692911000183"
+    },
+    "enderecoForm": {
+        "zona": "Urbana",
+        "cep": "35488000",
+        "bairro": "Centro",
+        "endereco": "Rua dos Produtores",
+        "numero": "123",
+        "estado": "Minas Gerais",
+        "complemento": "Sala 05"
+    },
+    "informacoesContatoForm": {
+        "email": "contato@agroeventos.com.br",
+        "telefone": "35369968877"
+    },
+    "status": "Ativo"
+}

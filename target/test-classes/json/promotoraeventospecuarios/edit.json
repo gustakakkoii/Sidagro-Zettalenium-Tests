@@ -1,0 +1,12 @@
+{
+    "enderecoForm": {
+        "zona": "Urbana",
+        "cep": "37200001",
+        "estado": "Minas Gerais",
+        "municipio": "Lavras",
+        "bairro": "Centro",
+        "endereco": "Rua Gustavo Pena",
+        "numero": "123",
+        "complemento": "Sala 05"
+    }
+}

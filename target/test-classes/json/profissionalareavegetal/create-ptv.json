@@ -1,0 +1,25 @@
+{
+    "pessoaFisicaForm": {
+        "nomeProprietario": "Otávio Benício Teixeira",
+        "documentoProprietario": "85215246840"
+    },
+    "informacoesProfissionaisForm": {
+        "formacaoProfissional": "Engenheiro Florestal",
+        "crea": "CREA-MG 123456/D",
+        "coordenadoriaRegional": "Coordenadoria Regional Itaguara"
+    },
+    "emissaoPTVForm": {
+        "habilitadoEmissaoPTV": true,
+        "extencaoHabilitacao": true,
+        "nomeEstabelecimentoList": [
+            "Casa Boa Esperança"
+        ]
+    },
+    "anexoFormList": [
+        {
+            "nomeAnexo": "teste-minio.png",
+            "descricaoAnexo": "Certificado do curso de habilitação para emissão de CFO"
+        }
+    ],
+    "status": "Ativo"
+}

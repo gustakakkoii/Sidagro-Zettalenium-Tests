@@ -1,0 +1,23 @@
+{
+    "version": 0,
+    "nome": "Quilograma",
+    "descricao": "quantidade",
+    "categoriaAgroList": [
+        {
+            "id": 1,
+            "value": "ANIMAL",
+            "label": "Animal"
+        },
+        {
+            "id": 2,
+            "value": "VEGETAL",
+            "label": "Vegetal"
+        },
+        {
+            "id": 3,
+            "value": "AGROTOXICO",
+            "label": "Agrotóxico"
+        }
+    ],
+    "status": "ATIVO"
+}

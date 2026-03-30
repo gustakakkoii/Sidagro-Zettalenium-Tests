@@ -1,0 +1,12 @@
+{
+    "grupo": "Anfíbios",
+    "nomeEspecie": "Salamandra Tigrina",
+    "nomeCientifico": "Ambystoma tigrinum",
+    "codigoMapa": "1234567890",
+    "maximoAnimaisGta": 30,
+    "controleRebanho": "Não",
+    "possuiSexoDefinido": "Não",
+    "permiteGta": "Sim",
+    "utilizaFormularioEmissaoGta": "Não",
+    "status": "Ativo"
+}

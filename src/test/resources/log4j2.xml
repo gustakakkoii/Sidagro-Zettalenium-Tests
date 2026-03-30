@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration>
+  <Appenders>
+	<RollingFile name="FILE" fileName="log4j-output/logs/gti-wms.log"
+		filePattern="log4j-output/logs/gti-wms.%d{yyyy-MM-dd-HH-mm-ss}-%i.log">
+		<PatternLayout>
+			<pattern>%d{ISO8601} %-5p %c{1} %m%n</pattern>
+		</PatternLayout>
+		<Policies>
+			<SizeBasedTriggeringPolicy size="4 MB" />
+		</Policies>
+		<DefaultRolloverStrategy max="10" />
+	</RollingFile>
+    
+    <Console name="STDOUT" target="SYSTEM_OUT" >
+      <PatternLayout pattern="%d{ISO8601} %-5p %c{1} %m%n" />
+    </Console>
+  </Appenders>
+  
+  <Loggers>
+    <Logger	name="br.ima.test" level="TRACE">
+			<AppenderRef ref="STDOUT" />
+			<AppenderRef ref="FILE" />
+	</Logger>
+	<Logger	name="br.zettalenium.test" level="TRACE">
+			<AppenderRef ref="STDOUT" />
+			<AppenderRef ref="FILE" />
+	</Logger>
+  </Loggers>
+</Configuration>

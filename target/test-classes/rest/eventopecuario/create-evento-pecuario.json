@@ -1,0 +1,33 @@
+{
+    "nomeEvento": "Torneio de Pássaros Teste API",
+    "inicioEvento": "2026-05-20T08:00:00",
+    "fimEvento": "2026-05-25T18:00:00",
+    "tipoEventoPecuario": "COM_FINALIDADE_COMERCIAL",
+    "atividadeEventoComercial": "LEILAO",
+    "tipoLeilao": "MISTO",
+    "promotoraEventosPecuarios": {
+        "id": 0,
+        "version": 0
+    },
+    "recintoEventoPecuario": {
+        "id": 0,
+        "version": 0
+    },
+    "possuiEstabelecimentoAlojamentoAnimal": false,
+    "estabelecimentoAgropecuario": null,
+    "especie": [
+        {
+            "id": 0,
+            "version": 0
+        }
+    ],
+    "profissionalAreaAnimal": [
+        {
+            "id": 0,
+            "version": 0
+        }
+    ],
+    "anexoList": [],
+    "observacao": "Evento que vai ocorrer em Lavras-MG para realização de uma corrida de pássaros.",
+    "status": "ATIVO"
+}

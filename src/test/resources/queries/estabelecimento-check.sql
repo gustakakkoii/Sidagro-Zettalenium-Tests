@@ -1,0 +1,13 @@
+select en.NOME_ESTABELECIMENTO,
+       en.CODIGO_IMA,
+       en.STATUS,
+       en.TIPO_ESTABELECIMENTO,
+       en.CADASTRO_PROVISORIO,
+       en.UNIDADE_MEDIDA_AREA,
+       en.AREA_TOTAL,
+       en.AREA_PRODUTIVA,
+       en.NUMCAR,
+       en.CONFRONTANTES,
+       en.VIAS_ACESSO
+from ESTABELECIMENTO_AGROPECUARIO en
+where en.ID= ':id';

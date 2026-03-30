@@ -1,0 +1,9 @@
+select cc.TIPO_CAMPO,
+       vpcc.VALOR as VALOR_POSSIVEL,
+       e.GRUPO_ESPECIE,
+       e.NOME_ESPECIE
+from CAMPO_COMPLEMENTAR cc
+    join CAMPO_COMPLEMENTAR_ESPECIE cce on cc.ID = cce.CAMPO_COMPLEMENTAR_ID
+    join ESPECIE e on cce.ESPECIE_ID = e.ID
+    left join VALOR_POSSIVEL_CAMPO_COMPLEMENTAR vpcc on vpcc.CAMPO_COMPLEMENTAR_ID = cc.ID
+where e.NOME_ESPECIE = ':nomeEspecie';

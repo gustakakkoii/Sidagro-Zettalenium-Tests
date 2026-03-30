@@ -1,0 +1,48 @@
+{
+    "informacoesBasicasForm": {
+        "nomeEstabelecimentoAgroindustrial": "Agroindustrial Boa Terra Ltda",
+        "possuiInsencaoInscricaoEstadual": false,
+        "numeroInscricaoEstadual": "18040708"
+    },
+    "proprietarioFormList": [
+        {
+            "nomeProprietario": "Otávio Benício Teixeira",
+            "documentoProprietario": "85215246840",
+            "tipoProprietario": "Física"
+        }
+    ],
+    "inspecaoForm": {
+        "numeroRegistroFederal": "RF-2026-0001",
+        "dataVencimentoRegistro": "2027-12-31",
+        "produtorFabricanteCheckBox": true,
+        "padronizador": true,
+        "envasilhador": true,
+        "atacadista": false,
+        "exportador": true,
+        "importador": false,
+        "comercio": true,
+        "outro": false
+    },
+    "nomeProdutoList": [
+        "Alface"
+    ],
+    "nomeResponsavelTecnico": "Otávio",
+    "estabelecimentoAgropecuarioForm": {
+        "possuiEstabelecimentoAgropecuario": true,
+        "mesmaGeolocalizacao": true,
+        "nomeEstabelecimentoAgropecuario": "Casa Boa Esperança"
+    },
+    "informacoesContatoForm": {
+        "utilizarContatoDeProprietarios": true,
+        "proprietarioList": [
+            "Otávio"
+        ]
+    },
+    "anexoFormList": [
+        {
+            "nomeAnexo": "teste-minio.png",
+            "descricaoAnexo": "Licença sanitária vigente"
+        }
+    ],
+    "situacao": "Ativo"
+}

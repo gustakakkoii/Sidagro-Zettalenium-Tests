@@ -1,0 +1,43 @@
+{
+    "informacoesBasicasForm": {
+        "cpf": "01234567890",
+        "nomeEsperado": "SEBASTIANA M DE CARVALHO",
+        "apelido": "Joãozinho",
+        "sexoEsperado": "Feminino",
+        "estadoCivil": "Solteiro",
+        "situacaoIndividuo": "Vivo"
+    },
+    "enderecoPostalForm": {
+        "cep": "35488000",
+        "estado": "Minas Gerais",
+        "municipio": "Itaguara",
+        "endereco": "SQN 404 Bloco A",
+        "numero": 12,
+        "bairro": "Asa Norte",
+        "complemento": "Apto 301",
+        "enderecoResidencial": false
+    },
+    "enderecoResidencialForm": {
+        "zona": "Rural",
+        "estado": "Distrito Federal",
+        "municipio": "Brasília",
+        "endereco": "Estrada Rio Branco"
+    },
+    "informacoesContatoForm": {
+        "email": "joao.silva@example.com",
+        "telefone": "(61) 99876-5432",
+        "obeservacaoTelefone": "Contato preferencial durante o horário comercial"
+    },
+    "representantesLegaisFormList": [
+        {
+            "representanteLegal": "Lucas Lopes",
+            "anexo": "teste-minio.png"
+        }
+    ],
+    "anexoFormList": [
+        {
+            "nomeAnexo": "teste-minio.png"
+        }
+    ],
+    "situacao": "Ativo"
+}

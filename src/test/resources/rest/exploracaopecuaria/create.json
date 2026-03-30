@@ -1,0 +1,33 @@
+{
+    "estabelecimentoAgropecuario": {
+        "version": 0
+    },
+    "unidadeMedidaArea": "METROS_QUADRADOS",
+    "areaUtilExploracao": 10.0,
+    "pessoaExploracaoPecuariaList": [
+        {
+            "pessoa": {
+                "version": 0
+            },
+            "titular": true,
+            "tipoProdutor": "ASSENTADO"
+        }
+    ],
+    "vinculoExploracaoPecuaria": {
+        "anexoVinculoExploracaoPecuaria": {
+            "nomeOriginalAnexo": "Contrato de Exploração",
+            "descricao": "Contrato de vínculo entre produtor e funcionário.",
+            "minioId": "a8144512-fe11-422a-a6bf-fa911d0364af"
+        },
+        "possuiDataVencimento": true,
+        "dataVencimento": "2026-12-12"
+    },
+    "especie": {
+        "version": 0
+    },
+    "possuiExploracaoPai": false,
+    "exploracaoPecuariaPai": null,
+    "anexoList": [],
+    "observacoes": "Exploração de aves para produção de carne",
+    "status": "ATIVO"
+}

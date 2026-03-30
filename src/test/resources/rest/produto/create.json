@@ -1,0 +1,21 @@
+{
+    "nome": "Cachaça",
+    "unidadeMedida": {
+        "id": 1,
+        "version": 0
+    },
+    "categoriaAgro": {
+        "id": 1
+    },
+    "areaAtuacaoList": [
+        {
+            "id":1
+        }
+    ],
+    "classificacaoProdutivaList": [
+        {
+            "id":1
+        }
+    ],
+    "status": "ATIVO"
+}

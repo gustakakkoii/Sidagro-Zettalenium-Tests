@@ -1,0 +1,63 @@
+{
+    "tipoPessoa": "PESSOA_JURIDICA",
+    "cnpj": "12463570000105",
+    "meioContatoList": [
+        {
+            "tipoContato": "EMAIL",
+            "contato": "contato@empresaexemplo.com",
+            "observacao": "Email principal para comunicações",
+            "obrigatorio": true
+        },
+        {
+            "tipoContato": "TELEFONE_RESIDENCIAL",
+            "contato": "1132557890",
+            "observacao": "Telefone fixo comercial",
+            "obrigatorio": true
+        }
+    ],
+    "enderecoPostal": {
+        "zona": "URBANA",
+        "municipio": "Itaguara",
+        "divisaoMunicipalList": [],
+        "estado": "MG",
+        "descricao": "Sede Administrativa",
+        "cep": "35488000",
+        "endereco": "Avenida Afonso Pena",
+        "numero": "1200",
+        "complemento": "8º andar",
+        "bairro": "Centro",
+        "localizacao": {
+            "latitude": -20.3922738,
+            "longitude": -44.486416
+        }
+    },
+    "enderecoResidencial": null,
+    "mesmoEndereco": true,
+    "anexoList": [],
+    "status": "ATIVO",
+    "usuario": {
+        "nome": "EmpresaExemploTecnologia",
+        "cnpj": "40918276000155",
+        "email": "contato@empresaexemplo.com",
+        "emailVerificado": false,
+        "roleList": []
+    },
+    "razaoSocial": "Empresa Exemplo Tecnologia LTDA",
+    "nomeFantasia": "ExemploTech",
+    "inscricaoEstadual": "9823716450",
+    "representanteLegalList": [
+        {
+            "pessoaFisica": {
+                "version": 0
+            },
+            "documentoVinculoList": [
+                {
+                    "nomeOriginalAnexo": "contrato_social.pdf",
+                    "descricao": "Contrato Social da Empresa",
+                    "minioId": "b912bbb5632bbbb3-c222-133b-b7cf-fb0bbbbbbbb"
+                }
+            ]
+        }
+    ],
+    "situacaoCadastral": "ATIVA"
+}

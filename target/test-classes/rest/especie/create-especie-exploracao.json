@@ -1,0 +1,15 @@
+{
+    "grupoEspecie": {
+        "value": "BOVIDEOS",
+        "label": "Bovídeos"
+    },
+    "nomeEspecie": "Boi Bandido",
+    "nomeCientifico": "Boys Bandidus",
+    "codigoMAPA": "5300100213",
+    "maximoAnimaisGTA": 50,
+    "possuiControleRebanhoNucleo": false,
+    "possuiSexoDefinido": true,
+    "permiteGTAPorHabilitado": false,
+    "utilizaFormularioEmissaoGTA": true,
+    "status": "ATIVO"
+}

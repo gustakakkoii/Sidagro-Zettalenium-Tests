@@ -1,0 +1,25 @@
+{
+    "tipoProfissional": "ANIMAL",
+    "pessoaFisica": {
+        "version": 0
+    },
+    "formacaoProfissional": {
+        "id": 3,
+        "value": "ENGENHEIRO_AGRONOMO",
+        "label": "Engenheiro Agrônomo"
+    },
+    "numeroRegistroProfissional": "CRMV-MG 12345",
+    "anexoList": [
+        {
+            "nomeOriginalAnexo": "foto.jpg",
+            "descricao": "Foto do dono da fazenda"
+        },
+        {
+            "nomeOriginalAnexo": "fotso.jpg",
+            "descricao": "Foto"
+        }
+    ],
+    "tipoEstabelecimentoAgroindustrial" : "ANIMAL",
+    "observacao": "Profissional recém-cadastrado na área de sanidade animal.",
+    "status": "ATIVO"
+}

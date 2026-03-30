@@ -1,0 +1,14 @@
+{
+    "informacoesBasicas": {
+        "integradoraOuCooperativa": "Integradora"
+    },
+    "informacoesContato": {
+        "observacoes": "Atendimento na parte da tarde"
+    },
+    "informacoesEndereco": {
+        "zona": "Rural",
+        "estado": "Minas Gerais",
+        "municipio": "Itaguara",
+        "endereco": "Estrada dos Carvalhos"
+    }
+}

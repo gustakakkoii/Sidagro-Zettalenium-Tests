@@ -1,0 +1,49 @@
+{
+    "tipoPessoa": "PESSOA_FISICA",
+    "meioContatoList": [
+        {
+            "tipoContato": "EMAIL",
+            "contato": "emailteste@email.com",
+            "observacao": "string",
+            "obrigatorio": true
+        }
+    ],
+    "enderecoPostal": {
+        "zona": "URBANA",
+        "cep": "37202876",
+        "municipio": "Lavras",
+        "estado": "MG",
+        "endereco": "Rua Mamante Vitorino",
+        "numero": 123,
+        "complemento": "Apartamento 101",
+        "bairro": "Aquenta Sol",
+        "localizacao": {
+            "latitude": -21.253652,
+            "longitude": -45.006299
+        }
+    },
+    "enderecoResidencial": {
+        "zona": "RURAL",
+        "municipio": "Lavras",
+        "estado": "MG",
+        "endereco": "Estrada da Fazenda Vale Verde",
+        "divisaoMunicipalList": [],
+        "localizacao": {
+            "latitude": -21.253652,
+            "longitude": -45.006299
+        }
+    },
+    "mesmoEndereco": true,
+    "status": "ATIVO",
+    "usuario": {
+        "cpf": "85215246840",
+        "email": "otavio.benicio.teixeira@agencia10clic.com.br",
+        "nome": "Otávio Benício Teixeira",
+        "status": "ATIVO"
+    },
+    "apelido": "string",
+    "dataNascimento": "2005-10-16",
+    "sexo": "NAO_INFORMADO",
+    "estadoCivil": "SOLTEIRO",
+    "situacaoIndividuo": "FALECIDO"
+}

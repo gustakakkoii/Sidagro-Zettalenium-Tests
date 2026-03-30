@@ -1,0 +1,54 @@
+{
+    "tipoPessoa": "PESSOA_JURIDICA",
+    "meioContatoList": [
+        {
+            "tipoContato": "EMAIL",
+            "contato": "empresa@testes.com",
+            "observacao": "",
+            "obrigatorio": true
+        },
+        {
+            "tipoContato": "TELEFONE_RESIDENCIAL",
+            "contato": "3536660000",
+            "observacao": "",
+            "obrigatorio": true
+        }
+    ],
+    "enderecoPostal": {
+        "zona": "URBANA",
+        "municipio": "Lavras",
+        "divisaoMunicipalList": [],
+        "estado": "MG",
+        "descricao": null,
+        "cep": "37200002",
+        "endereco": "Rua Progresso",
+        "numero": "33",
+        "complemento": "sala 2",
+        "bairro": "Centro",
+        "localizacao": {
+            "latitude": -21.253652,
+            "longitude": -45.006299
+        }
+    },
+    "enderecoResidencial": null,
+    "mesmoEndereco": true,
+    "anexoList": [],
+    "status": "ATIVO",
+    "cnpj": "27692911000183",
+    "razaoSocial": "TestesAutomatizadosLTDA",
+    "nomeFantasia": "TestesAutomatizadosLTDA",
+    "representanteLegalList": [
+        {
+            "pessoaFisica": {
+                "version": 0
+            },
+            "documentoVinculoList": [
+                {
+                    "nomeOriginalAnexo": "documento.pdf",
+                    "descricao": "Certidão de Nascimento",
+                    "minioId": "a812aaa4521aaaa2-f111-122a-a6bf-fa9aaaaaaa"
+                }
+            ]
+        }
+    ]
+}

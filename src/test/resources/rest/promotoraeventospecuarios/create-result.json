@@ -1,0 +1,42 @@
+{
+    "nomePromotora": "Eventos Agropecuários Silva",
+    "opcaoRecolhimentoPromotoraEventos": {
+        "aderidaAoFundoPrivado": false
+    },
+    "proprietario": {
+       "version": 0
+    },
+    "endereco": {
+        "zona": "URBANA",
+        "municipio": "Lavras",
+        "estado": "MG",
+        "endereco": "Rua Doutor Baker",
+        "numero": "55",
+        "bairro": "Ignácio Valentini",
+        "cep": "37200439",
+        "complemento": "",
+        "divisaoMunicipalList": [],
+        "localizacao": {
+            "latitude": -21.258937,
+            "longitude": -44.997521
+        }
+    },
+    "meioContatoList": [
+        {
+            "tipoContato": "EMAIL",
+            "contato": "carlos.silva@example.com"
+        },
+        {
+            "tipoContato": "TELEFONE_RESIDENCIAL",
+            "contato": "(35) 99999-8888"
+        }
+    ],
+    "vinculoPromotoraEventosPecuarios": {
+        "anexoVinculoPromotoraEventosPecuarios": {
+            "nomeOriginalAnexo": "teste-minio.png",
+            "descricao": "Foto do dono da fazenda vinculada"
+        }
+    },
+    "anexoList": [],
+    "observacoes": "Promotora especializada em feiras agropecuárias e leilões bovinos."
+}

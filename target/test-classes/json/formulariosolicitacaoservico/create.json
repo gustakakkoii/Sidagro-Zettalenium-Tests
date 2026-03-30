@@ -1,0 +1,20 @@
+{
+    "informacoesBasicas": {
+        "nomeServico": "TestesWEBAutomatizados",
+        "geraCertificado": true,
+        "aplicaAprovacao": true
+    },
+    "documentoSolicitacaoList": [
+        {
+            "nomeDocumento": "Documento Testes 1",
+            "descricaoDocumento": "Descrição Testes 1",
+            "obrigatoriedade": true
+        },
+        {
+            "nomeDocumento": "Documento Testes 2",
+            "descricaoDocumento": "Descrição Testes 2",
+            "obrigatoriedade": true
+        }
+    ],
+    "situacao": "Ativo"
+}

@@ -1,0 +1,63 @@
+{
+    "tipoEstabelecimentoAgroindustrial": "VEGETAL",
+    "nomeComercial": "Agroindústria João Testes Ltda",
+    "possuiIsencaoInscricaoEstadual": false,
+    "inscricaoEstadual": "123456789012",
+    "proprietarioEstabelecimentoAgroindustrialList": [
+        {
+            "pessoa": {
+                "version": 0
+            },
+            "contactavel": true
+        }
+    ],
+    "registroFederal": "MAPA-MG-12345",
+    "dataVencimentoRegistro": "2030-12-31",
+    "atividadeDesenvolvidaList": [
+        {
+            "id": 5
+        }
+    ],
+    "produtoList": [
+        {
+            "version": 0
+        }
+    ],
+    "estabelecimentoAgropecuario": {
+        "version": 0
+    },
+    "responsavelTecnico": {
+        "version": 0
+    },
+    "endereco": {
+        "zona": "URBANA",
+        "municipio": "Lavras",
+        "estado": "MG",
+        "divisaoMunicipalList": [],
+        "cep": "37200900",
+        "endereco": "Rua Doutor Baker",
+        "numero": "55",
+        "complemento": "",
+        "bairro": "Ignácio Valentini",
+        "localizacao": {
+            "latitude": -21.258937,
+            "longitude": -44.997521
+        }
+    },
+    "localizadoEstabelecimentoAgropecuarioCadastradoIma": true,
+    "mesmaGeolocalizacaoEstabelecimentoAgropecuario": false,
+    "meioContatoList": [
+        {
+            "tipoContato": "EMAIL",
+            "contato": "contato@verdevale.com.br",
+            "obrigatorio": true
+        },
+        {
+            "tipoContato": "TELEFONE_MOVEL",
+            "contato": "(35) 99999-8888",
+            "obrigatorio": false
+        }
+    ],
+    "status": "ATIVO",
+    "observacao": "Cadastro realizado para safra 2026"
+}

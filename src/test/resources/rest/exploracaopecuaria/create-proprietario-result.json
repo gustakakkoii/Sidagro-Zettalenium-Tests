@@ -1,0 +1,32 @@
+{
+    "id": 0,
+    "version": 0,
+    "estabelecimentoAgropecuario": {
+        "id": 14,
+        "version": 0
+    },
+    "unidadeMedidaArea": "HECTARES",
+    "areaUtilExploracao": 10.0,
+    "pessoaExploracaoPecuariaList": [
+        {
+            "id": 0,
+            "version": 0,
+            "pessoa": {
+                "id": 18,
+                "version": 0
+            },
+            "tipoProdutor": "PROPRIETARIO",
+            "titular": true
+        }
+    ],
+    "vinculoExploracaoPecuaria": null,
+    "especie": {
+        "id": 0,
+        "version": 0
+    },
+    "possuiExploracaoPai": false,
+    "exploracaoPecuariaPai": null,
+    "anexoList": [],
+    "observacoes": "Novo proprietário da exploração pecuária onde seu tipo é proprietário.",
+    "status": "ATIVO"
+}

@@ -1,0 +1,60 @@
+{
+    "version": 0,
+    "tipoPessoa": "PESSOA_FISICA",
+    "meioContatoList": [
+        {
+            "version": 0,
+            "createdBy": 1,
+            "lastModifiedBy": 1,
+            "tipoContato": "EMAIL",
+            "contato": "emailteste@email.com",
+            "observacao": "string",
+            "obrigatorio": true
+        }
+    ],
+    "enderecoPostal": {
+        "zona": "URBANA",
+        "municipio": "Lavras",
+        "divisaoMunicipalList": [],
+        "estado": "MG",
+        "descricao": null,
+        "cep": "37202876",
+        "endereco": "Rua Mamante Vitorino",
+        "numero": "123",
+        "complemento": "Apartamento 101",
+        "bairro": "Aquenta Sol",
+        "localizacao": {
+            "latitude": -21.253652,
+            "longitude": -45.006299
+        }
+    },
+    "enderecoResidencial": {
+        "zona": "RURAL",
+        "municipio": "Lavras",
+        "endereco": "Estrada da Fazenda Vale Verde",
+        "divisaoMunicipalList": [],
+        "estado": "MG",
+        "descricao": null,
+        "localizacao": {
+            "latitude": -21.253652,
+            "longitude": -45.006299
+        }
+    },
+    "mesmoEndereco": true,
+    "anexoList": [],
+    "status": "ATIVO",
+    "usuario": {
+        "version": 0,
+        "nome": "Lucas Lopes",
+        "cpf": "09668406079",
+        "email": "lucas123@gmail.com",
+        "emailVerificado": false,
+        "status": "ATIVO",
+        "roleList": []
+    },
+    "apelido": "string",
+    "dataNascimento": "2005-10-16",
+    "sexo": "NAO_INFORMADO",
+    "estadoCivil": "SOLTEIRO",
+    "situacaoIndividuo": "FALECIDO"
+}

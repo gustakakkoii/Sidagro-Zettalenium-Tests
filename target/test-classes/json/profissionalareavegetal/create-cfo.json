@@ -1,0 +1,29 @@
+{
+    "pessoaFisicaForm": {
+        "nomeProprietario": "Otávio Benício Teixeira",
+        "documentoProprietario": "85215246840"
+    },
+    "informacoesProfissionaisForm": {
+        "formacaoProfissional": "Engenheiro Agrônomo",
+        "crea": "CREA-MG 123456/D",
+        "coordenadoriaRegional": "Coordenadoria Regional Itaguara"
+    },
+    "emissaoCFOForm": {
+        "habilitadoEmissaoCFO": true,
+        "extencaoHabilitacao": false,
+        "habilitacaoPragasList": [
+            {
+                "nomePraga": "Cigarrinha do Café",
+                "nomeCientificoPraga": "EmpoascaKraemeri",
+                "dataCursoHabilitacao": "2024-03-15"
+            }
+        ]
+    },
+    "anexoFormList": [
+        {
+            "nomeAnexo": "teste-minio.png",
+            "descricaoAnexo": "Certificado do curso de habilitação para emissão de CFO"
+        }
+    ],
+    "status": "Ativo"
+}

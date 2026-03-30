@@ -1,0 +1,6 @@
+select ep.NOME_EVENTO,
+       ep.TIPO_EVENTO_PECUARIO,
+       pep.NOME_PROMOTORA
+from EVENTO_PECUARIO ep
+         join PROMOTORA_EVENTOS_PECUARIOS pep on pep.ID = ep.PROMOTORA_EVENTOS_PECUARIOS_ID
+where ep.NOME_EVENTO = ':nomeEvento';

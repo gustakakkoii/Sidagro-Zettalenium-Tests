@@ -1,0 +1,35 @@
+{
+    "informacoesBasicasForm": {
+        "nomeEvento": "Leilão Bovino Teste API",
+        "periodoDe": "01/03/2026",
+        "periodoAte": "05/03/2026"
+    },
+    "especieDoEventoFormList": [
+        {
+            "especie": "Boi Bandido",
+            "grupoEspecie": "Bovídeos",
+            "tipoLeilao": "Animais com ambas as finalidades engorda e reprodução (misto)",
+            "codigoMapa": "5300100213"
+        }
+    ],
+    "caracterizacaoForm": {
+        "tipoEventoPecuario": "Com Finalidade Comercial",
+        "atividadeEvento": "Leilão",
+        "tipoLeilao": "Animais com ambas as finalidades engorda e reprodução (misto)"
+    },
+    "promotoraForm": {
+        "nomePromotora": "Eventos Agropecuários Silva"
+    },
+    "recintoEstabelecimentoForm": {
+        "nomeRecinto": "ExpoLavras Teste API"
+    },
+    "estabelecimentoAgropecuarioApoioForm": {
+        "possuiApoio": false
+    },
+    "responsavelTecnicoFormList": [
+        {
+            "nomeResponsavel": "Gustavo Pentest"
+        }
+    ],
+    "observacoes": "Evento de leilão bovino teste automatizado"
+}

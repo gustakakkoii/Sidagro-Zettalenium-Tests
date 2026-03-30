@@ -1,0 +1,9 @@
+select rep.NOME,
+       rep.TIPO_RECINTO_EVENTO_PECUARIO,
+       rep.UNIDADE_MEDIDA_AREA,
+       rep.AREA_ALOJAMENTO_ANIMAIS,
+       rep.CAPACIDADE_LOTACAO_BOVIDEOS,
+       rep.RECEBE_ANIMAIS_DESCANSO,
+       rep.STATUS
+from RECINTO_EVENTO_PECUARIO rep
+where rep.CODIGO_IMA = ':codigoIma';

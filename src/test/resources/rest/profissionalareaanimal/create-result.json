@@ -1,0 +1,25 @@
+{
+    "tipoProfissional": "ANIMAL",
+    "formacaoProfissional": {
+        "id": 1,
+        "value": "MEDICO_VETERINARIO",
+        "label": "Médico Veterinário"
+    },
+    "numeroRegistroProfissional": "CRMV-MG 12345",
+    "tipoRegistroCrmv": "PRIMARIO",
+    "cadastradoVacinacaoBrucelose": true,
+    "anexoList": [
+        {
+            "nomeOriginalAnexo": "fotso.jpg",
+            "descricao": "Foto do dono da fazenda",
+            "minioId": "a8124512-f111-122axxxx-a6bf-fa9aaaa"
+        },
+        {
+            "nomeOriginalAnexo": "fotso.jpg",
+            "descricao": "Foto",
+            "minioId": "a812aaa4521aaaa2-f111-122a-a6bf-fa9aaaaaaa"
+        }
+    ],
+    "observacao": "Profissional recém-cadastrado na área de sanidade animal.",
+    "status": "ATIVO"
+}

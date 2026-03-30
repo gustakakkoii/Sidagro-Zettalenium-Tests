@@ -1,0 +1,13 @@
+{
+    "nomeServico": "TestesWEB",
+    "geraCertificado": true,
+    "aplicaAprovacaoTacita": true,
+    "documentoList": [
+        {
+            "nomeDocumento": "RG ou CNH",
+            "obrigatorio": true,
+            "descricaoDocumento": "Cópia digitalizada do documento de identificação com foto."
+        }
+    ],
+    "status": "ATIVO"
+}

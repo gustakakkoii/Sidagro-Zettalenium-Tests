@@ -1,0 +1,25 @@
+{
+    "cnpj": "56516684000133",
+    "razaoSocial": "Integradora Agrícola do Cerrado Ltda.",
+    "nomeFantasia": "AgroCerrado",
+    "tipoIntegradoraCooperativa": "INTEGRADORA",
+    "status": "ATIVO",
+    "meioContatoList": [
+        {
+            "tipoContato": "EMAIL",
+            "contato": "contato@agrocerrado.com.br",
+            "observacao": "Contato institucional"
+        }
+    ],
+    "endereco": {
+        "zona": "RURAL",
+        "municipio": "Itaguara",
+        "estado": "MG",
+        "divisaoMunicipalList": [],
+        "endereco": "Estrada da Fazenda Vale Verde",
+        "localizacao": {
+            "latitude": -20.39,
+            "longitude": -44.49
+        }
+    }
+}

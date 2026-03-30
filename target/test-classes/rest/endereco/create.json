@@ -1,0 +1,13 @@
+{
+    "zona": "RURAL",
+    "municipio": "Lavras",
+    "distrito": null,
+    "localidade": null,
+    "divisaoMunicipalList": [],
+    "estado": "MG",
+    "endereco": "Estrada da Fazenda Vale Verde",
+    "localizacao": {
+        "latitude": -21.248376462633246,
+        "longitude": -44.988296544279535
+    }
+}

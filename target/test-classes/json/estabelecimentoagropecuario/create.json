@@ -1,0 +1,37 @@
+{
+    "informacoesBasicasForm": {
+        "tipoEstabelecimento": "Casa",
+        "nomeEstabelecimento": "Boa Vista",
+        "cadastroProvisorio": false
+    },
+    "proprietarioFormList": [
+        {
+            "tipoProprietario": "Física",
+            "nomeProprietario": "Lucas Lopes",
+            "documentoProprietario": "09668406079"
+        }
+    ],
+    "enderecoForm": {
+        "zona": "Urbana",
+        "cep": "37200001",
+        "numero": "354",
+        "complemento": "Casa",
+        "distrito": "Rodoviaria",
+        "localidade": "Lavras",
+        "latitude": "-20.39",
+        "longitude": "-44.49"
+    },
+    "informacoesComplementaresForm": {
+        "unidadeMedidaAreas": "Hectares",
+        "areaTotal": 15.00,
+        "areaProdutiva": 10.00
+    },
+    "anexoFormList": [
+        {
+            "nomeAnexo": "teste-minio.png",
+            "descricaoAnexo": "teste componente"
+        }
+    ],
+    "codIbge": 3138203,
+    "status": "Ativo"
+}

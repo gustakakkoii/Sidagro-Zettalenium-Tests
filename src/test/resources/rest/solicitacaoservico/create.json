@@ -1,0 +1,28 @@
+{
+    "status": "ATIVO",
+    "statusAprovacao": "AGUARDANDO_ANALISE_INICIAL",
+    "parecer": "",
+    "numeroProtocolo": "8T3L823RHN",
+    "estado": "SP",
+    "municipio": "São Paulo",
+    "aplicarAprovacaoTacita": false,
+    "prazoAprovacaoTacita": 0,
+    "cpfSolicitante": "10487412656",
+    "nomeSolicitante": "João da Silva",
+    "emailSolicitante": "joao.silva@email.com",
+    "anexoList": [
+        {
+            "nomeOriginalAnexo": "rg_joao_silva.pdf",
+            "descricao": "Anexo RG",
+            "minioId": "3e567-e8912-123-s456-4261474000",
+            "documentoSolicitacao": null
+        },
+        {
+            "nomeOriginalAnexo": "comprovante_residencia.jpg",
+            "descricao": "Comprovante de Residência",
+            "minioId": "89f123-245h-6fi8-j91k123467012",
+            "documentoSolicitacao": null
+        }
+    ],
+    "observacao": "Alguma observação opcional."
+}

@@ -1,0 +1,9 @@
+{
+    "usuario": {
+        "id": 1,
+        "version": 0
+    },
+    "titulo": "Nova atualização do sistema",
+    "assunto": "Foi implantada uma nova versão com melhorias no controle de GTAs.",
+    "lida": false
+}

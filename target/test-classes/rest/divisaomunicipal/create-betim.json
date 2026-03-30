@@ -1,0 +1,11 @@
+{
+    "tipo": "DISTRITO",
+    "divisaoMunicipal": "Betim-DV",
+    "municipio": "Betim",
+    "estado": "MG",
+    "localizacao": {
+        "latitude": "-19.9676",
+        "longitude": "-44.1991"
+    },
+    "status": "ATIVO"
+}

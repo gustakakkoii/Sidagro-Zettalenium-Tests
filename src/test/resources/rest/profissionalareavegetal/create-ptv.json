@@ -1,0 +1,32 @@
+{
+    "tipoProfissional": "VEGETAL",
+    "formacaoProfissional": {
+        "id": 4,
+        "value": "ENGENHEIRO_FLORESTAL",
+        "label": "Engenheiro Florestal"
+    },
+    "crea": "506779200",
+    "habilitadoEmissaoCFOeCFOC": false,
+    "extensaoHabilitacao": true,
+    "habilitadoEmissaoPTV": true,
+    "estabelecimentoAgropecuarioList": [
+        {
+        "version": 0
+        }
+    ],
+    "anexoList": [
+        {
+            "nomeOriginalAnexo": "foto.jpg",
+            "descricao": "Foto do profissional",
+            "minioId": "a8124512-f111-122a-a6bf-fa9aaaa"
+        }
+    ],
+    "coordenadoriaRegional": {
+        "version": 0
+    },
+    "pessoaFisica": {
+        "version": 0
+    },
+    "observacao": "Habilitado para emissão de CFO/CFOC (não é serviço oficial).",
+    "status": "ATIVO"
+}

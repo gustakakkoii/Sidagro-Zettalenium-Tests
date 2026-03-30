@@ -1,0 +1,11 @@
+select e.GRUPO_ESPECIE,
+       e.NOME_ESPECIE,
+       e.NOME_CIENTIFICO,
+       e.CODIGOMAPA,
+       e.MAXIMO_ANIMAISGTA,
+       e.POSSUI_CONTROLE_REBANHO_NUCLEO,
+       e.POSSUI_SEXO_DEFINIDO,
+       e.PERMITE_GTA_POR_HABILITADO,
+       e.UTILIZA_FORMULARIO_EMISSAOGTA
+from especie e
+where e.CODIGOMAPA = ':codigoMapa'

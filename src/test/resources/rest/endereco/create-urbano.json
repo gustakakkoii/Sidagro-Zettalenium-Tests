@@ -1,0 +1,13 @@
+{
+    "zona": "URBANA",
+    "cep": 36570003,
+    "estado": "MG",
+    "municipio": "Viçosa",
+    "endereco": "Rua Elvira Vieira",
+    "bairro": "Centro",
+    "numero": 121,
+    "localizacao": {
+        "latitude": -20.75668,
+        "longitude": -42.88196
+    }
+}

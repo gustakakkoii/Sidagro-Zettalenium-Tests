@@ -1,0 +1,63 @@
+{
+    "tipoPessoa": "PESSOA_JURIDICA",
+    "cnpj": "20308900000108",
+    "meioContatoList": [
+        {
+            "tipoContato": "EMAIL",
+            "contato": "contato@novempresa.com.br",
+            "observacao": "Email principal",
+            "obrigatorio": true
+        },
+        {
+            "tipoContato": "TELEFONE_COMERCIAL",
+            "contato": "3533334455",
+            "observacao": "Telefone comercial",
+            "obrigatorio": true
+        }
+    ],
+    "enderecoPostal": {
+        "zona": "URBANA",
+        "municipio": "Lavras",
+        "divisaoMunicipalList": [],
+        "estado": "MG",
+        "descricao": null,
+        "cep": "37200002",
+        "endereco": "Rua Progresso",
+        "numero": "33",
+        "complemento": "sala 2",
+        "bairro": "Centro",
+        "localizacao": {
+            "latitude": -21.253652,
+            "longitude": -45.006299
+        }
+    },
+    "enderecoResidencial": null,
+    "mesmoEndereco": true,
+    "anexoList": [],
+    "status": "ATIVO",
+    "usuario": {
+        "nome": "NovaEmpresaLTDA",
+        "cnpj": "12345678000195",
+        "email": "contato@novempresa.com.br",
+        "emailVerificado": true,
+        "roleList": []
+    },
+    "razaoSocial": "Nova Empresa de Sistemas Ltda",
+    "nomeFantasia": "Nova Sistemas",
+    "inscricaoEstadual": "9876543210",
+    "representanteLegalList": [
+        {
+            "pessoaFisica": {
+                "version": 0
+            },
+            "documentoVinculoList": [
+                {
+                    "nomeOriginalAnexo": "contrato_social.pdf",
+                    "descricao": "Contrato Social",
+                    "minioId": "b123bbb4521cccc3-d222-233b-b7cf-fb8bbbbbbbb"
+                }
+            ]
+        }
+    ],
+    "situacaoCadastral": "ATIVA"
+}

@@ -1,0 +1,30 @@
+{
+    "tipoUnidadeAdministrativa": {
+        "value": "COORDENADORIA_REGIONAL",
+        "label": "Coordenadoria Regional"
+    },
+    "nome": "Coordenadoria Regional Itaguara",
+    "unidadePai": {
+        "id": 1,
+        "version": 0
+    },
+    "sigla": "CRITG01",
+    "endereco": {
+        "zona": "RURAL",
+        "municipio": "Itaguara",
+        "estado": "MG",
+        "endereco": "Estrada da Fazenda Vale Verde",
+        "localizacao": {
+            "latitude": -20.39,
+            "longitude": -44.49
+        }
+    },
+    "meioContatoList": [
+        {
+            "tipoContato": "TELEFONE_MOVEL",
+            "contato": "995986772",
+            "observacao": "Testes API"
+        }
+    ],
+    "status": "ATIVO"
+}

@@ -1,0 +1,12 @@
+{
+    "version": 0,
+    "tipo": "DISTRITO",
+    "divisaoMunicipal": "TUDM001-DV",
+    "municipio": "Lavras",
+    "estado": "MG",
+    "localizacao": {
+        "latitude": -21.23,
+        "longitude": -44.98
+    },
+    "status": "ATIVO"
+}

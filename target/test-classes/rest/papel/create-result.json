@@ -1,0 +1,16 @@
+{
+    "version": 0,
+    "status": "ATIVO",
+    "nome": "Funcionário IMA - Veterinário",
+    "tipoPapel": "COMPLEMENTAR",
+    "permissaoList": {
+        "NAO_MAPEADO": [
+            {
+                "id": 1
+            },
+            {
+                "id": 2
+            }
+        ]
+    }
+}

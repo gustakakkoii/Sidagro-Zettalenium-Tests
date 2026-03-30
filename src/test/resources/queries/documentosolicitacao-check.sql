@@ -1,0 +1,7 @@
+select ds.NOME_DOCUMENTO,
+       ds.OBRIGATORIO,
+       ds.DESCRICAO_DOCUMENTO
+from DOCUMENTO_SOLICITACAO ds
+    join FORMULARIO_SOLICITACAO_SERVICO fss on ds.FORMULARIO_SOLICITACAO_SERVICO_ID = fss.ID
+where fss.NOME_SERVICO = ':nomeServico'
+  and ds.NOME_DOCUMENTO = ':nomeDocumento';

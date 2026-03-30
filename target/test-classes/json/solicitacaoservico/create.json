@@ -1,0 +1,20 @@
+{
+    "informacoesBasicas": {
+        "nomeServico": "TestesWEB",
+        "estado": "Minas Gerais",
+        "municipio": "Lavras",
+        "aplicaAprovacao": true
+    },
+    "solicitante": {
+        "cpfSolicitante": "89009463079",
+        "nomeSolicitante": "Joao da Silva",
+        "emailSolicitante": "joao.silva@example.com"
+    },
+    "documentoSolicitacao": {
+        "nomeDocumentoList": [
+            "teste-minio.png"
+        ],
+        "observacao": "Documentos anexados conforme exigência"
+    },
+    "situacao": "Ativo"
+}

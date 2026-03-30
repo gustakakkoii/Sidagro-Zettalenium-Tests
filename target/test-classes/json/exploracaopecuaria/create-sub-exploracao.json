@@ -1,0 +1,33 @@
+{
+    "estabelecimentoAgropecuarioForm": {
+        "nomeEstabelecimento": "Casa Boa Esperança"
+    },
+    "informacoesdeAreaForm": {
+        "unidadeMedida": "Metros Quadrados",
+        "areaUtil": 10
+    },
+    "produtorFormList": [
+        {
+            "tipoProdutor": "Proprietário",
+            "proprietarioForm": {
+                "nomeProprietario": "Lucas Lopes",
+                "tipoProprietario": "Física",
+                "documentoProprietario": "09668406079"
+            }
+        }
+    ],
+    "especieForm": {
+        "especie": "Sapo-cururu",
+        "grupoEspecie": "Anfíbios",
+        "codigoMapa": "5300100212"
+    },
+    "subExploracaoForm": {
+        "possuiExploracao": "true",
+        "exploracaoPai": null
+    },
+    "localizacaoForm": {
+        "municipio": "Itaguara",
+        "estado": "Minas Gerais"
+    },
+    "status": "Ativo"
+}

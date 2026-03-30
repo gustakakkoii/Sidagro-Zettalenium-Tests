@@ -1,0 +1,19 @@
+{
+    "id": 1,
+    "version": 0,
+    "createdDate": "2025-06-11T18:07:54.794869302",
+    "lastModifiedDate": "2025-06-11T18:07:54.794869302",
+    "grupoEspecie": {
+        "value": "ANFIBIOS",
+        "label": "Anfíbios"
+    },
+    "nomeEspecie": "Sapo-cururu",
+    "nomeCientifico": "Rhinella marina",
+    "codigoMAPA": "5300100212",
+    "maximoAnimaisGTA": 50,
+    "possuiControleRebanhoNucleo": false,
+    "possuiSexoDefinido": true,
+    "permiteGTAPorHabilitado": false,
+    "utilizaFormularioEmissaoGTA": true,
+    "status": "ATIVO"
+}

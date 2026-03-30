@@ -1,0 +1,14 @@
+{
+    "tipo": "Tipo de Exploração",
+    "valor": [
+        "Área de pastagem degradada"
+    ],
+    "grupoEspecie": [
+        "Anfíbios",
+        "Bovídeos"
+    ],
+    "nomeEspecie": [
+        "Sapo-cururu",
+        "Boi Bandido"
+    ]
+}

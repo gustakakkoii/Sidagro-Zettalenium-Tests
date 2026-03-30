@@ -1,0 +1,27 @@
+{
+    "version": 0,
+    "tipoCampo": "TIPO_MANEJO",
+    "valoresPossiveis": [
+        "Teste"
+    ],
+    "especieAssociadaList": [
+        {
+            "version": 0,
+            "grupoEspecie": "ANFIBIOS",
+            "especie": {
+                "version": 0,
+                "grupo": "ANFIBIOS",
+                "nomeEspecie": "rã-touro",
+                "nomeCientifico": "Lithobates catesbeianus",
+                "codigoMAPA": "ANF002",
+                "maximoAnimaisGTA": 100,
+                "possuiControleRebanhoNucleo": true,
+                "possuiSexoDefinido": true,
+                "especiePermiteGTAPorHabilitado": true,
+                "utilizaFormularioEmissaoGTA": true,
+                "status": "INATIVO"
+            }
+        }
+    ],
+    "status": "ATIVO"
+}

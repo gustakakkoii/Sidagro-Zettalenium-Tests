@@ -1,0 +1,32 @@
+{
+    "informacoesBasicasForm": {
+        "nome": "Certificadora Boi Garantido Ltda",
+        "credenciamento": "202488",
+        "situacaoCertificadora": "Regular",
+        "situacao": "Ativo"
+    },
+    "enderecoForm": {
+        "cep": "37200001",
+        "estado": "Minas Gerais",
+        "municipio": "Lavras",
+        "endereco": "Av. Afonso Pena",
+        "numero": "1500",
+        "bairro": "Centro",
+        "complemento": "Sala 501"
+    },
+    "proprietarioForm": {
+        "nomeProprietario": "Josefa e Luna Automatizados Ltda",
+        "documentoProprietario": "91900830000120"
+    },
+    "responsavelForm": {
+        "nomeProprietario": "Otávio Benício Teixeira",
+        "documentoProprietario": "85215246840"
+    },
+    "anexoFormList": [
+        {
+            "nomeAnexo": "teste-minio.png",
+            "descricaoAnexo": "teste componente"
+        }
+    ],
+    "certificadoraEscritorio": false
+}

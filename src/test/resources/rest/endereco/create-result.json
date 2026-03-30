@@ -1,0 +1,15 @@
+{
+    "id": 8,
+    "version": 0,
+    "createdDate": "2025-09-23T12:35:36.535873303",
+    "lastModifiedDate": "2025-09-23T12:35:36.535873303",
+    "zona": "RURAL",
+    "municipio": "Lavras",
+    "divisaoMunicipalList": [],
+    "endereco": "Estrada da Fazenda Vale Verde",
+    "estado": "MG",
+    "localizacao": {
+        "latitude": -21.248376462633246,
+        "longitude": -44.988296544279535
+    }
+}

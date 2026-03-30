@@ -1,0 +1,63 @@
+{
+    "tipoPessoa": "PESSOA_FISICA",
+    "meioContatoList": [
+        {
+            "tipoContato": "EMAIL",
+            "contato": "mariana.silva@teste.com",
+            "observacao": "Email de contato profissional",
+            "obrigatorio": true
+        }
+    ],
+    "enderecoPostal": {
+        "zona": "URBANA",
+        "cep": "37200001",
+        "municipio": "Lavras",
+        "estado": "MG",
+        "endereco": "Rua Gustavo Pena",
+        "numero": 450,
+        "complemento": "Casa 2",
+        "bairro": "Centro",
+        "localizacao": {
+            "latitude": -21.244912,
+            "longitude": -45.000873
+        }
+    },
+    "enderecoResidencial": {
+        "zona": "RURAL",
+        "municipio": "Lavras",
+        "estado": "MG",
+        "endereco": "Estrada da Fazenda Vale Verde",
+        "divisaoMunicipalList": [],
+        "localizacao": {
+            "latitude": -21.244912,
+            "longitude": -45.000873
+        }
+    },
+    "mesmoEndereco": false,
+    "status": "ATIVO",
+    "usuario": {
+        "cpf": "20111389062",
+        "email": "mariana.silva@teste.com",
+        "nome": "Mariana Silva",
+        "status": "ATIVO"
+    },
+    "representanteLegalList": [
+        {
+            "pessoaFisica": {
+                "version": 0
+            },
+            "documentoVinculoList": [
+                {
+                    "nomeOriginalAnexo": "documento.pdf",
+                    "descricao": "Certidão de Nascimento",
+                    "minioId": "a812aaa4521aaaa2-f111-122a-a6bf-fa9aaaaaaa"
+                }
+            ]
+        }
+    ],
+    "apelido": "Mari",
+    "dataNascimento": "1998-07-24",
+    "sexo": "FEMININO",
+    "estadoCivil": "CASADO",
+    "situacaoIndividuo": "VIVO"
+}

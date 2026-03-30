@@ -1,0 +1,14 @@
+{
+    "informacoesBasicasForm": {
+        "nome": "TestesAutomatizadosWeb",
+        "tipo": "Complementar"
+    },
+    "modulosForm": {
+        "animal": true,
+        "controle": false,
+        "geral": true,
+        "servicos": true,
+        "vegetal": false
+    },
+    "status": "Ativo"
+}

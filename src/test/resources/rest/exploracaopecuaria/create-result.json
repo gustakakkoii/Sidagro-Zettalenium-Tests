@@ -1,0 +1,28 @@
+{
+    "estabelecimentoAgropecuario": {
+        "id": 0
+    },
+    "unidadeMedidaArea": "METROS_QUADRADOS",
+    "areaUtilExploracao": 10.0,
+    "pessoaExploracaoPecuariaList": [
+        {
+            "pessoa": {
+                "id": 0
+            },
+            "tipoProdutor": "ASSENTADO",
+            "titular": true
+        }
+    ],
+    "vinculoExploracaoPecuaria": {
+        "anexoVinculoExploracaoPecuaria": {
+            "nomeOriginalAnexo": "Contrato de Exploração"
+        },
+        "dataVencimento": "2026-12-12"
+    },
+    "especie": {
+        "id": 0,
+        "status": "ATIVO"
+    },
+    "observacoes": "Exploração de aves para produção de carne",
+    "status": "ATIVO"
+}

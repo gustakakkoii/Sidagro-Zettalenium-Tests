@@ -1,0 +1,14 @@
+{
+    "nomeVariedadeList": [
+        "Soja precoceAutomatizados",
+        "Soja tardiaAutomatizados"
+    ],
+    "pragaList": [
+        "Praga Exemplar"
+    ],
+    "informacoesBasicasForm": {
+        "nomeCultura": "SojaTestesAutomatizados",
+        "tipoCultura": "Perene"
+    },
+    "status": "Ativo"
+}

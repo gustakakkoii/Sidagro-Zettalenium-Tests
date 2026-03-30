@@ -1,0 +1,11 @@
+{
+    "tipo": "DISTRITO",
+    "divisaoMunicipal": "Contagem-DV",
+    "municipio": "Contagem",
+    "estado": "MG",
+    "localizacao": {
+        "latitude": "-19.9386",
+        "longitude": "-44.0529"
+    },
+    "status": "ATIVO"
+}

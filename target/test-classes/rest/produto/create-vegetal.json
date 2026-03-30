@@ -1,0 +1,11 @@
+{
+    "nome": "Alface",
+    "unidadeMedida": {
+        "id": 1,
+        "version": 0
+    },
+    "categoriaAgro": {
+        "id": 2
+    },
+    "status": "ATIVO"
+}

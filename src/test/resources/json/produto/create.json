@@ -1,0 +1,18 @@
+{
+    "nome": "Cachaça",
+    "unidadeMedida": "Quilograma",
+    "tipoProduto": "Animal",
+    "areaAtuacaoForm": {
+        "carne": true,
+        "leite": false,
+        "mel": true,
+        "ovos": false,
+        "pescados": true
+    },
+    "classificacaoProdutivaForm": {
+        "produtoFinal": true,
+        "materiaPrima": false
+    },
+    "classificacaoProdutivaList": [],
+    "status": "Ativo"
+}

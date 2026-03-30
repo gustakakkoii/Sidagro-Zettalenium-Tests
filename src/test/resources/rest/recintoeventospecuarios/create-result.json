@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "nome": "ExpoLavras Teste API",
+    "tipoRecintoEventoPecuario": "PARQUE_EXPOSICAO",
+    "complemento": "",
+    "unidadeMedidaArea": "METROS_QUADRADOS",
+    "areaAlojamentoAnimais": 2000,
+    "capacidadeLotacaoBovideos": 200.0,
+    "recebeAnimaisDescanso": false,
+    "pessoaList": [
+        {
+            "version": 0
+        }
+    ],
+    "endereco": {
+        "version": 0,
+        "zona": "URBANA",
+        "municipio": "Lavras",
+        "estado": "MG",
+        "endereco": "Rua Doutor Baker",
+        "divisaoMunicipalList": [],
+        "localizacao": {
+            "latitude": -21.258937,
+            "longitude": -44.997521
+        },
+        "descricao": null,
+        "cep": "37200900",
+        "numero": "55",
+        "complemento": "",
+        "bairro": "Ignácio Valentini"
+    },
+    "meioContatoList": [
+        {
+            "version": 0,
+            "tipoContato": "EMAIL",
+            "contato": "expolavras@gmail.com",
+            "observacao": null,
+            "obrigatorio": true
+        },
+        {
+            "version": 0,
+            "tipoContato": "TELEFONE_MOVEL",
+            "contato": "35998707070",
+            "observacao": null,
+            "obrigatorio": true
+        }
+    ],
+    "observacao": null,
+    "status": "ATIVO"
+}

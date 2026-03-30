@@ -1,0 +1,3 @@
+select ua.TIPO_UNIDADE_ADMINISTRATIVA, ua.SIGLA, ua.STATUS
+from UNIDADE_ADMINISTRATIVA ua
+where ua.NOME = ':nome';

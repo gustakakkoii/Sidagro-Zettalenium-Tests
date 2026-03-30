@@ -1,0 +1,33 @@
+{
+    "informacoesBasicasForm": {
+        "nomeEvento": "Torneio de Pássaros Teste API",
+        "periodoDe": "01/03/2026",
+        "periodoAte": "05/03/2026"
+    },
+    "especieDoEventoFormList": [
+        {
+            "especie": "Sapo-cururu",
+            "grupoEspecie": "Rhinella marina",
+            "codigoMapa": "5300100212"
+        }
+    ],
+    "caracterizacaoForm": {
+        "tipoEventoPecuario": "Sem Finalidade Comercial",
+        "atividadeEvento": "Exposição"
+    },
+    "promotoraForm": {
+        "nomePromotora": "Eventos Agropecuários Silva"
+    },
+    "recintoEstabelecimentoForm": {
+        "nomeRecinto": "ExpoLavras Teste API"
+    },
+    "estabelecimentoAgropecuarioApoioForm": {
+        "possuiApoio": false
+    },
+    "responsavelTecnicoFormList": [
+        {
+            "nomeResponsavel": "Gustavo Pentest"
+        }
+    ],
+    "observacoes": "Evento de teste automatizado"
+}

@@ -1,0 +1,29 @@
+{
+    "estabelecimentoAgropecuarioForm": {
+        "nomeEstabelecimento": "Casa Boa Esperança"
+    },
+    "informacoesdeAreaForm": {
+        "unidadeMedida": "Metros Quadrados",
+        "areaUtil": 1000
+    },
+    "produtorFormList": [
+        {
+            "tipoProdutor": "Proprietário",
+            "proprietarioForm": {
+                "nomeProprietario": "Otávio Benício Teixeira",
+                "tipoProprietario": "Física",
+                "documentoProprietario": "85215246840"
+            }
+        }
+    ],
+    "especieForm": {
+        "especie": "Boi Bandido",
+        "grupoEspecie": "Bovídeos",
+        "codigoMapa": "5300100213"
+    },
+    "localizacaoForm": {
+        "municipio": "Itaguara",
+        "estado": "Minas Gerais"
+    },
+    "status": "Ativo"
+}

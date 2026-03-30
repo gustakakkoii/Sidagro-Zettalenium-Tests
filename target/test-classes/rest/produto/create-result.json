@@ -1,0 +1,26 @@
+{
+    "unidadeMedida": {
+        "id": 30,
+        "version": 0
+    },
+    "nome": "Cachaça",
+    "categoriaAgro": {
+        "id": 1
+    },
+    "areaAtuacaoList": [
+        {
+            "id": 1,
+            "label": "Carne",
+            "value": "CARNE"
+        }
+    ],
+    "classificacaoProdutivaList": [
+        {
+            "id": 1,
+            "label": "Matéria Prima",
+            "value": "MATERIA_PRIMA"
+        }
+    ],
+    "version": 0,
+    "status": "ATIVO"
+}

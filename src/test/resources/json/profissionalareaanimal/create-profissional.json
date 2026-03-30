@@ -1,0 +1,20 @@
+{
+    "anexoFormList": [
+        {
+            "nomeAnexo": "teste-minio.png"
+        }
+    ],
+    "status": "Ativo",
+    "informacaoProfissionalForm": {
+        "formacaoProfissional": "Médico Veterinário",
+        "crmvMg": "MG/20254381",
+        "tipoRegistro": "Primário",
+        "coordenadoriaRegional": "Coordenadoria Regional Itaguara",
+        "escritorioSeccional": "Escritorio Seccional Itaguara",
+        "cadastradoVacinacaoBrucelose": "Sim"
+    },
+    "pessoaFisicaForm": {
+        "nomeProprietario": "Lucas Lopes",
+        "documentoProprietario": "09668406079"
+    }
+}

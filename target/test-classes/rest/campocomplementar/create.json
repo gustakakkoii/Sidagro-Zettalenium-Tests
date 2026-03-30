@@ -1,0 +1,10 @@
+{
+    "tipoCampo": "TIPO_MANEJO",
+    "valorPossivelList": [
+        {
+            "valor": "Teste"
+        }
+    ],
+    "especieAssociadaList": [],
+    "status": "ATIVO"
+}

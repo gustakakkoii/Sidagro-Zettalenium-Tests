@@ -1,0 +1,40 @@
+{
+    "tipoProfissional": "VEGETAL",
+    "formacaoProfissional": {
+        "id": 4,
+        "value": "ENGENHEIRO_FLORESTAL",
+        "label": "Engenheiro Florestal"
+    },
+    "crea": "506779200",
+    "habilitadoEmissaoCFOeCFOC": true,
+    "extensaoHabilitacao": true,
+    "habilitadoEmissaoPTV": false,
+    "profissionalAreaVegetalPragaList": [
+        {
+            "dataVencimentoHabilitacao": "2029-03-15",
+            "dataCursoHabilitacao": "2024-03-15",
+            "observacao": "Curso realizado pelo IMA com certificação válida"
+        }
+    ],
+    "estabelecimentoAgropecuarioList": null,
+    "anexoList": [
+        {
+            "nomeOriginalAnexo": "foto.jpg",
+            "descricao": "Foto do profissional",
+            "minioId": "a8124512-f111-122a-a6bf-fa9aaaa"
+        }
+    ],
+    "produtoList": [
+        {
+            "version": 0
+        }
+    ],
+    "coordenadoriaRegional": {
+        "version": 0
+    },
+    "pessoaFisica": {
+        "version": 0
+    },
+    "observacao": "Habilitado para emissão de CFO/CFOC (não é serviço oficial).",
+    "status": "ATIVO"
+}
